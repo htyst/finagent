@@ -1,8 +1,4 @@
-# FinAgent-03
-
-**当前使用版本：FinAgent-03；默认分支：`main`。** 直接克隆本仓库或在 GitHub 选择 `main` → **Code → Download ZIP**，获取的就是当前版本，无需另外查找 `finagent-03` 文件夹或切换分支。
-
-本仓库根目录只有一套应用源码：`backend/`、`frontend/` 和 `scripts/`。历史提交、旧测试分支及历史验收文档用于追溯，不会作为另一套应用被默认启动。`datasets/demo_financial_v2/` 是当前应用需要的合成数据集，名称中的 `v2` 不代表旧版项目。
+# FinAgent-v4
 
 一个使用合成数据的 AI 银行助手，支持账户与账单查询、转账、模拟理财、卡片、订阅代扣和生日安排。Live 使用 DeepSeek 动态工具循环，并记录目标、类型化执行 DAG、检查点和回执；查询、权限、确认、模拟强验证和提交由服务端控制。
 
@@ -51,7 +47,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\dev.ps1 -Mode mock
 ```
 
-打开 **http://127.0.0.1:5173**，选择演示用户“林晓”。后端地址为 http://127.0.0.1:8000；`/api/health` 和 `/api/demo/info` 可用于检查服务。
+`/api/health` 和 `/api/demo/info` 可用于检查服务。
 
 首次全新安装应看到 **20 位用户、56 个账户、25,471 笔现金流水**；另有信用卡、负债、订阅等完整年度档案。可在 PowerShell 运行 `(Invoke-RestMethod http://127.0.0.1:8000/api/demo/users).data.Count` 核对用户数量，应为 `20`。
 
